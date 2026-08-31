@@ -8,6 +8,6 @@ Meu nome é Matheus e sou aluno do curso Bacharelado em Jogos Digitais na Puc-SP
 [Hava Nice Day (itch.io)](https://luaninja.itch.io/hava-nice-day) -> [Repositório](https://github.com/matbrgod/Hava-Nice-Day)<br>
 [Submundo dos ratos (itch.io)](https://lv-shyny.itch.io/gamejam-hug) -> [Repositório](https://github.com/HericCarvalho/ProjetoRats)<br>
 [Expedição Olho da Tempestade (itch.io)](https://yuriyurui.itch.io/expedicao-olho-da-tempestade) -> [Repositório](https://github.com/matbrgod/Projeto-3-Semestre)<br>
-[A Icônica Batalha da Maria Azul (itch.io)]() -> [Repositório](https://github.com/HericCarvalho/ProjetoScienza)<br>
+[A Icônica Batalha da Maria Azul (itch.io)](https://camp-studio.itch.io/a-batlha-icnica-da-estao-maria-azul) -> [Repositório](https://github.com/HericCarvalho/ProjetoScienza)<br>
 
-[Projeto Atual]() -> [Repositório](https://github.com/matbrgod/Projeto_4-_Semestre)<br>
+Projeto Atual -> [Repositório](https://github.com/matbrgod/Projeto_4-_Semestre)<br>
