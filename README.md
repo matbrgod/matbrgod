@@ -11,4 +11,4 @@ Meu nome é Matheus e sou aluno do curso Bacharelado em Jogos Digitais na Puc-SP
 [A Batalha Icônica da Estação Maria Azul (itch.io)](https://camp-studio.itch.io/a-batlha-icnica-da-estao-maria-azul) -> [Repositório](https://github.com/HericCarvalho/ProjetoScienza)<br>
 [Genedread (itch.io)](https://matheus-barroso.itch.io/genedread) -> [Repositório](https://github.com/matbrgod/Projeto_4-_Semestre)<br>
 
-Projeto Atual -> [Repositório](https://github.com/matbrgod/Projeto_4-_Semestre)<br>
+Projeto Atual -> [Repositório](https://github.com/matbrgod/Projeto-G4C)<br>
